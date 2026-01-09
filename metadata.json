@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VeriTruth AI - Fake News Detector",
+  "description": "A sophisticated AI-powered tool that analyzes news content for authenticity, logical fallacies, and factual accuracy using the Gemini 3 Pro model with real-time web grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
